@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mi corazón en casa · Identidad de marca</title>
+<meta name="description" content="Manual de identidad de marca de Mi corazón en casa y su submarca Pitayita.">
+<link rel="icon" href="assets/logo/logo-corazon.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Nunito:wght@400;600;700&family=Josefin+Sans:wght@300;400&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* Degradado del logotipo */
+  --rosa-chicle:#FB74D8; --fucsia:#F05AA6; --coral:#F6655F; --naranja:#F7892F;
+  /* Fondos de publicaciones */
+  --lila:#B496EE; --malva:#C99CC7; --miel:#FEC96D; --calabaza:#EB8439;
+  --fresa:#F09695; --menta:#CCF2E5; --algodon:#FFD2EF; --azul-rey:#1F2E9A; --uva:#4F1696;
+  /* Neutros */
+  --papel:#FFF8F0; --tinta:#3A2A3F; --tinta-suave:#6B5A70; --hoja:#8DB07A;
+  --degradado: linear-gradient(90deg,var(--rosa-chicle),var(--fucsia) 35%,var(--coral) 65%,var(--naranja));
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--papel);color:var(--tinta);font:400 17px/1.65 "Nunito",system-ui,sans-serif}
+img{max-width:100%;display:block}
+a{color:#B8236F}
+h1,h2,h3{font-family:"Fraunces",Georgia,serif;line-height:1.15;margin:0 0 .5em}
+h2{font-size:clamp(2rem,4vw,2.8rem)}
+h3{font-size:1.3rem;margin-top:1.6em}
+.script{font-family:"Dancing Script",cursive;font-weight:700}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+.eyebrow{font-family:"Josefin Sans",sans-serif;letter-spacing:.18em;text-transform:uppercase;font-size:.8rem;color:var(--tinta-suave)}
+.lead{font-size:1.2rem;max-width:62ch}
+.nota{background:#fff;border-left:5px solid var(--miel);padding:12px 16px;border-radius:0 12px 12px 0;font-size:.95rem;margin:1.2em 0}
+.nota b{color:var(--calabaza)}
+.tag{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:var(--algodon);color:#9b2b72;padding:2px 9px;border-radius:99px;vertical-align:middle;margin-left:6px}
+
+/* Navegación */
+nav{position:sticky;top:0;z-index:10;background:rgba(255,248,240,.92);backdrop-filter:blur(8px);border-bottom:1px solid #f1e3d8}
+nav .wrap{display:flex;gap:18px;align-items:center;overflow-x:auto;padding-top:10px;padding-bottom:10px;white-space:nowrap}
+nav a{color:var(--tinta);text-decoration:none;font-weight:600;font-size:.9rem}
+nav a:hover{color:var(--fucsia)}
+nav .marca{font-family:"Dancing Script",cursive;font-size:1.4rem;background:var(--degradado);-webkit-background-clip:text;background-clip:text;color:transparent;margin-right:8px}
+
+/* Portada */
+.portada{position:relative;overflow:hidden;padding:70px 0 80px;text-align:center}
+.portada::before,.portada::after{content:"";position:absolute;border-radius:50%;filter:blur(40px);opacity:.55;z-index:-1}
+.portada::before{width:520px;height:420px;background:radial-gradient(circle,var(--algodon),transparent 70%);left:-120px;top:-80px}
+.portada::after{width:520px;height:420px;background:radial-gradient(circle,#ffe0b8,transparent 70%);right:-140px;bottom:-120px}
+.portada img{width:min(420px,80vw);margin:0 auto 10px;mix-blend-mode:multiply}
+.portada h1{font-size:clamp(1.3rem,2.6vw,1.7rem);font-weight:400;font-style:italic;color:var(--tinta-suave)}
+.portada .lema{font-family:"Dancing Script",cursive;font-size:clamp(2rem,5vw,3rem);background:var(--degradado);-webkit-background-clip:text;background-clip:text;color:transparent;margin:.2em 0}
+
+section{padding:72px 0;border-top:1px solid #f1e3d8}
+section:nth-of-type(even){background:#fff}
+.num{font-family:"Dancing Script",cursive;font-size:2.4rem;color:#B8236F;margin-right:8px}
+
+.grid{display:grid;gap:20px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.g4{grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}
+.card{background:var(--papel);border-radius:20px;padding:22px;border:1px solid #f1e3d8}
+section:nth-of-type(even) .card{background:var(--papel)}
+section:nth-of-type(odd) .card{background:#fff}
+.card h4{font-family:"Fraunces",serif;font-size:1.15rem;margin:0 0 .3em}
+.card p{margin:0}
+.valor .emoji{font-size:1.8rem;line-height:1}
+
+/* Tono */
+.si,.no{border-radius:16px;padding:18px 20px}
+.si{background:#eaf7ef;border:1px solid #bfe5cc}
+.no{background:#fdeeee;border:1px solid #f3c6c6}
+.si h4::before{content:"✓ "}.no h4::before{content:"✕ "}
+.si ul,.no ul{margin:.4em 0 0;padding-left:1.1em}
+
+/* Logo */
+.lienzo{border-radius:20px;display:flex;align-items:center;justify-content:center;min-height:260px;padding:28px}
+.lienzo.claro{background:#fff;border:1px solid #f1e3d8}
+.lienzo.claro img{mix-blend-mode:multiply;max-height:300px}
+.lienzo img.firma{width:min(320px,100%)}
+.firma-color{width:min(320px,100%);aspect-ratio:400/240;-webkit-mask:url(assets/logo/firma-blanca.png) center/contain no-repeat;mask:url(assets/logo/firma-blanca.png) center/contain no-repeat;background:var(--degradado)}
+.firma-tinta{background:var(--tinta)}
+.pie{font-size:.88rem;color:var(--tinta-suave);margin-top:8px}
+.incorrecto{position:relative}
+.incorrecto::after{content:"✕";position:absolute;top:10px;right:14px;background:#e04848;color:#fff;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-weight:700}
+.proteccion{position:relative;outline:2px dashed var(--fucsia);outline-offset:-2px;padding:36px}
+
+/* Color */
+.degradado-barra{height:90px;border-radius:20px;background:var(--degradado);margin-bottom:16px}
+.muestra{border-radius:18px;overflow:hidden;border:1px solid #eadbd0;background:#fff;cursor:pointer;transition:transform .15s}
+.muestra:hover{transform:translateY(-3px)}
+.muestra .c{height:110px;display:flex;align-items:flex-end;padding:10px 12px;font-family:"Fraunces",serif;font-weight:600;font-size:1.6rem}
+.muestra .d{padding:10px 12px;font-size:.88rem}
+.muestra .d b{display:block;font-size:1rem}
+.muestra .d code{font-size:.85rem;color:var(--tinta-suave)}
+.copiado{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:var(--tinta);color:#fff;padding:10px 18px;border-radius:99px;opacity:0;transition:opacity .2s;pointer-events:none;font-weight:600}
+.copiado.ver{opacity:1}
+
+/* Tipografía */
+.tipo{padding:24px;border-radius:20px;background:#fff;border:1px solid #f1e3d8}
+.tipo .muestra-t{font-size:2.4rem;line-height:1.1;margin:.2em 0}
+.tipo small{color:var(--tinta-suave)}
+
+/* Imágenes */
+.foto{border-radius:18px;overflow:hidden;background:#fff;border:1px solid #f1e3d8}
+.foto img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.foto.ancha img{aspect-ratio:16/9}
+.foto figcaption{padding:10px 14px;font-size:.88rem;color:var(--tinta-suave)}
+figure{margin:0}
+
+/* Plantilla post */
+.post{aspect-ratio:1/1;border-radius:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:12%;position:relative;color:#fff;font-family:"Dancing Script",cursive;font-size:clamp(1.3rem,2.6vw,1.9rem);line-height:1.25}
+.post .firma-mini{position:absolute;bottom:6%;left:50%;transform:translateX(-50%);width:28%;aspect-ratio:400/240;-webkit-mask:url(assets/logo/firma-blanca.png) center/contain no-repeat;mask:url(assets/logo/firma-blanca.png) center/contain no-repeat;background:currentColor}
+.post .flecha{position:absolute;bottom:7%;right:7%;font-family:"Nunito";font-size:1.6rem}
+.post.oscuro-texto{color:var(--tinta)}
+
+/* Pitayita */
+.pitayita{background:linear-gradient(135deg,#fff0f7,#f1fbe9)}
+.pita-logo{font-family:"Fraunces",serif;font-weight:700;font-size:3.2rem;color:#D6297A;letter-spacing:-.01em}
+.pita-logo span{color:#5E9E3F}
+
+/* Canales */
+.canal{display:flex;gap:14px;align-items:center;text-decoration:none;color:var(--tinta)}
+.canal .ico{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;color:#fff;font-weight:700;flex:none}
+.canal small{display:block;color:var(--tinta-suave)}
+
+.pendientes li{margin-bottom:.5em}
+footer{padding:50px 0;text-align:center;color:var(--tinta-suave);font-size:.9rem}
+footer .script{font-size:2rem;background:var(--degradado);-webkit-background-clip:text;background-clip:text;color:transparent}
+</style>
+</head>
+<body>
+
+<nav aria-label="Secciones">
+  <div class="wrap">
+    <span class="marca">Mi corazón en casa</span>
+    <a href="#esencia">Esencia</a>
+    <a href="#tono">Tono</a>
+    <a href="#logo">Logotipo</a>
+    <a href="#color">Color</a>
+    <a href="#tipografia">Tipografía</a>
+    <a href="#grafica">Gráfica</a>
+    <a href="#fotografia">Fotografía</a>
+    <a href="#aplicaciones">Aplicaciones</a>
+    <a href="#pitayita">Pitayita</a>
+    <a href="#canales">Canales</a>
+    <a href="#pendientes">Pendientes</a>
+  </div>
+</nav>
+
+<header class="portada">
+  <div class="wrap">
+    <img src="assets/logo/logo-corazon.jpg" alt="Logotipo de Mi corazón en casa: letras en acuarela rosa y naranja dentro de un corazón de libros, planetas, hojas y pinceles">
+    <p class="eyebrow">Manual de identidad de marca · v0.1 · diciembre 2026</p>
+    <p class="lema">Educar en casa, con el corazón</p>
+    <h1>Guía para que todo lo que hagamos se vea y se sienta como <em>Mi corazón en casa</em>.</h1>
+  </div>
+</header>
+
+<main>
+
+<section id="esencia">
+  <div class="wrap">
+    <p class="eyebrow"><span class="num">01</span>Esencia</p>
+    <h2>Quiénes somos</h2>
+    <p class="lead"><strong>Mi corazón en casa</strong> es el proyecto de Eli: una mamá que educa en casa y comparte lo que aprende en el camino. Hay tips educativos, reseñas de libros infantiles, actividades, arte y música, y una comunidad de mamás en Mérida, Yucatán.</p>
+
+    <div class="grid g2" style="margin-top:28px">
+      <figure class="foto"><img src="assets/img/eli.jpg" alt="Eli, fundadora de Mi corazón en casa, sonriendo entre plantas"><figcaption>Eli, la cara y la voz de la marca.</figcaption></figure>
+      <div>
+        <h3 style="margin-top:0">Propósito <span class="tag">propuesta</span></h3>
+        <p>Acompañar a las familias que eligen educar desde casa, con ideas sencillas, buenos libros y mucho juego, para que aprender sea algo que se vive con el corazón.</p>
+        <h3>Qué hacemos</h3>
+        <ul>
+          <li>Tips educativos y crianza (Charlotte Mason, Waldorf, juego libre).</li>
+          <li>Reseñas de libros infantiles.</li>
+          <li>Actividades, manualidades y recursos descargables (como <em>¡Dar gracias!</em> y <em>El abc del otoño</em>).</li>
+          <li>Comunidad y eventos para mamás en Mérida (por ejemplo, <em>Entre mamás tejiendo</em>).</li>
+          <li>Juguetes naturales a través de la submarca <a href="#pitayita">Pitayita</a>.</li>
+        </ul>
+        <h3>Para quién</h3>
+        <p>Mamás y familias con niños pequeños que educan en casa o buscan una crianza más consciente, creativa y cercana a la naturaleza, en Mérida y en todo el mundo hispanohablante.</p>
+      </div>
+    </div>
+
+    <h3>Valores</h3>
+    <div class="grid g3">
+      <div class="card valor"><div class="emoji">❤️</div><h4>Amor y empatía</h4><p>Educar desde el vínculo. Cultivar la empatía en los niños empieza por cómo los tratamos.</p></div>
+      <div class="card valor"><div class="emoji">📚</div><h4>Buenos libros</h4><p>La lectura en familia como puerta a todo lo demás.</p></div>
+      <div class="card valor"><div class="emoji">🌿</div><h4>Naturaleza</h4><p>Materiales naturales, plantas, estaciones del año y tiempo al aire libre.</p></div>
+      <div class="card valor"><div class="emoji">🎨</div><h4>Creatividad</h4><p>El arte es una forma de expresión tan elemental como hablar. Hecha para crear.</p></div>
+      <div class="card valor"><div class="emoji">🧸</div><h4>Juego libre</h4><p>Los niños necesitan tiempo y espacio, incluso para aburrirse.</p></div>
+      <div class="card valor"><div class="emoji">🤝</div><h4>Comunidad</h4><p>Ninguna mamá debería educar sola. Nos acompañamos entre mamás.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="tono">
+  <div class="wrap">
+    <p class="eyebrow"><span class="num">02</span>Personalidad y tono</p>
+    <h2>Cómo hablamos</h2>
+    <p class="lead">Hablamos como una amiga que es mamá y maestra a la vez. Contamos lo que nos funcionó, sin sermones y sin presumir. Tuteamos, con calidez y con fundamento.</p>
+    <div class="grid g4" style="margin:24px 0">
+      <div class="card"><h4>Cálida</h4><p>Cercana, cariñosa, sin exagerar.</p></div>
+      <div class="card"><h4>Curiosa</h4><p>Le encanta aprender y lo contagia.</p></div>
+      <div class="card"><h4>Creativa</h4><p>Propone, inventa, hace con las manos.</p></div>
+      <div class="card"><h4>Serena</h4><p>Transmite calma, no prisa ni culpa.</p></div>
+    </div>
+    <div class="grid g2">
+      <div class="si"><h4>Así sí</h4><ul>
+        <li>“Exponer las obras de los niños en casa fomenta la confianza en sí mismos.”</li>
+        <li>Frases cortas, una idea por tarjeta.</li>
+        <li>Explicar el porqué (con fuentes cuando se habla de ciencia o desarrollo).</li>
+        <li>Emojis con moderación: ❤️ 🌈 📚 🌿.</li>
+      </ul></div>
+      <div class="no"><h4>Así no</h4><ul>
+        <li>Culpar o asustar (“si no haces esto, estás dañando a tu hijo”).</li>
+        <li>Tecnicismos sin explicar.</li>
+        <li>Tono de vendedor o MAYÚSCULAS para gritar.</li>
+        <li>Prometer resultados mágicos.</li>
+      </ul></div>
+    </div>
+    <div class="nota"><b>A validar con Eli:</b> estos rasgos salen de las publicaciones que revisamos. Conviene que ella confirme que se reconoce en ellos.</div>
+  </div>
+</section>
+
+<section id="logo">
+  <div class="wrap">
+    <p class="eyebrow"><span class="num">03</span>Logotipo</p>
+    <h2>El logotipo</h2>
+    <p class="lead">La marca tiene dos versiones: el <strong>corazón ilustrado</strong> (logo principal) y la <strong>firma</strong> (solo las letras), que acompaña cada publicación.</p>
+
+    <div class="grid g2" style="margin-top:24px">
+      <div>
+        <div class="lienzo claro"><img src="assets/logo/logo-corazon.jpg" alt="Logo principal: corazón ilustrado"></div>
+        <p class="pie"><b>Principal · corazón ilustrado.</b> Para portadas, perfil, web, materiales impresos y descargables. Siempre sobre fondo blanco o papel.</p>
+      </div>
+      <div>
+        <div class="lienzo" style="background:var(--lila)"><img class="firma" src="assets/logo/firma-blanca.png" alt="Firma Mi corazón en casa en blanco"></div>
+        <p class="pie"><b>Firma · blanca.</b> Sobre fondos de color de la paleta, como en las publicaciones.</p>
+      </div>
+      <div>
+        <div class="lienzo claro"><div class="firma-color" role="img" aria-label="Firma en degradado rosa a naranja"></div></div>
+        <p class="pie"><b>Firma · degradado.</b> Sobre fondo blanco o papel. Retoma los colores del logo principal.</p>
+      </div>
+      <div>
+        <div class="lienzo" style="background:var(--miel)"><div class="firma-color firma-tinta" role="img" aria-label="Firma en color tinta"></div></div>
+        <p class="pie"><b>Firma · tinta.</b> Para fondos claros donde el blanco no se lee (miel, menta, algodón) y para impresión a una tinta.</p>
+      </div>
+    </div>
+
+    <div class="nota"><b>Provisional:</b> la firma se recortó de una publicación y el corazón viene de una imagen JPG. Funcionan en pantalla, pero hay que pedir los <b>archivos originales</b> (PNG transparente en alta resolución, o mejor aún SVG/AI/PDF vectorial) antes de imprimir o hacer la web definitiva.</div>
+
+    <h3>Reglas de uso</h3>
+    <div class="grid g3">
+      <div class="card"><h4>Área de protección</h4><p>Deja libre alrededor del logo un espacio igual a la altura de la “M” de “Mi”. Nada de texto ni bordes dentro de esa zona.</p></div>
+      <div class="card"><h4>Tamaño mínimo</h4><p>Corazón: 120 px de ancho en pantalla o 3 cm impreso. Firma: 90 px o 2 cm. Más chico, las letras se pierden.</p></div>
+      <div class="card"><h4>Posición en posts</h4><p>Firma centrada abajo, a unos 25–30% del ancho de la imagen. En fotos, puede ir en la esquina inferior derecha.</p></div>
+    </div>
+
+    <h3>Usos incorrectos</h3>
+    <div class="grid g4">
+      <div><div class="lienzo claro incorrecto" style="min-height:170px"><img src="assets/logo/logo-corazon.jpg" alt="" style="transform:scaleX(1.5);max-height:120px"></div><p class="pie">No deformar ni estirar.</p></div>
+      <div><div class="lienzo incorrecto" style="min-height:170px;background:var(--azul-rey)"><img src="assets/logo/logo-corazon.jpg" alt="" style="max-height:130px"></div><p class="pie">No poner el corazón (con su fondo blanco) sobre colores.</p></div>
+      <div><div class="lienzo claro incorrecto" style="min-height:170px"><img class="firma" src="assets/logo/firma-blanca.png" alt="" style="filter:drop-shadow(0 0 1px #ddd)"></div><p class="pie">No usar la firma blanca sobre fondos claros.</p></div>
+      <div><div class="lienzo claro incorrecto" style="min-height:170px"><img src="assets/logo/logo-corazon.jpg" alt="" style="max-height:120px;transform:rotate(-18deg);filter:hue-rotate(140deg)"></div><p class="pie">No rotar ni cambiar sus colores.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="color">
+  <div class="wrap">
+    <p class="eyebrow"><span class="num">04</span>Color</p>
+    <h2>Paleta de color</h2>
+    <p class="lead">Una paleta de acuarela, alegre y cálida. Sale directamente del logo y de los fondos que la marca ya usa en Instagram. <em>Toca cualquier color para copiar su código.</em></p>
+
+    <h3>El degradado de la marca</h3>
+    <div class="degradado-barra" role="img" aria-label="Degradado de rosa chicle a naranja"></div>
+    <div class="grid g4" data-grupo="principal"></div>
+
+    <h3>Fondos para publicaciones</h3>
+    <p>Un color plano por publicación (o por carrusel). Cada muestra indica su contraste con texto blanco y con tinta. El mínimo es 4.5 para texto normal y 3 para frases grandes.</p>
+    <div class="grid g4" data-grupo="fondos"></div>
+
+    <h3>Neutros</h3>
+    <div class="grid g4" data-grupo="neutros"></div>
+
+    <div class="nota"><b>Legibilidad:</b> hoy la marca pone frases blancas sobre lila, malva y calabaza. Funciona como frase grande y decorativa, pero su contraste queda por debajo de 3. Recomendamos:<br>· <b>Azul rey</b> y <b>uva</b>: texto blanco siempre.<br>· <b>Lila, malva, calabaza, fresa y degradado</b>: blanco solo en frases muy grandes (de 28 px en adelante, con letra gruesa). Para cualquier texto pequeño, tinta.<br>· <b>Miel, menta y algodón</b>: siempre tinta.<br>· En la web, los párrafos van siempre en tinta sobre papel o blanco.</div>
+  </div>
+</section>
+
+<section id="tipografia">
+  <div class="wrap">
+    <p class="eyebrow"><span class="num">05</span>Tipografía</p>
+    <h2>Tipografías</h2>
+    <p class="lead">Las publicaciones usan una letra script con textura para las frases y, en algunas, una sans geométrica fina en mayúsculas. Para la web proponemos tres familias gratuitas (Google Fonts) que mantienen ese espíritu y se leen bien. <span class="tag">propuesta</span></p>
+    <div class="grid g2" style="margin-top:20px">
+      <div class="tipo">
+        <small>Títulos · Fraunces</small>
+        <p class="muestra-t" style="font-family:'Fraunces';font-weight:600">Aprender en casa</p>
+        <small>Serif cálida, con aire de libro de cuentos. Para títulos y destacados.</small>
+      </div>
+      <div class="tipo">
+        <small>Acentos · Dancing Script</small>
+        <p class="muestra-t script" style="color:var(--fucsia)">con el corazón</p>
+        <small>Script parecida a la firma. Solo para frases cortas, nunca para párrafos.</small>
+      </div>
+      <div class="tipo">
+        <small>Texto · Nunito</small>
+        <p class="muestra-t" style="font-family:'Nunito';font-size:1.25rem;line-height:1.5">Los niños necesitan tiempo y espacio para jugar, explorar y, a veces, aburrirse.</p>
+        <small>Sans redondeada y amable. Para párrafos, botones y menús.</small>
+      </div>
+      <div class="tipo">
+        <small>Etiquetas · Josefin Sans</small>
+        <p class="muestra-t" style="font-family:'Josefin Sans';font-weight:300;letter-spacing:.12em;text-transform:uppercase;font-size:1.7rem">Charlotte Mason</p>
+        <small>Geométrica fina en mayúsculas, como en los posts de temas. Para etiquetas y subtítulos.</small>
+      </div>
+    </div>
+    <div class="nota"><b>A confirmar:</b> si Eli tiene el nombre de la fuente de la firma o de sus plantillas de Canva, la incluimos aquí para que todo quede igual.</div>
+  </div>
+</section>
+
+<section id="grafica">
+  <div class="wrap">
+    <p class="eyebrow"><span class="num">06</span>Gráfica e ilustración</p>
+    <h2>Acuarela y dibujo a mano</h2>
+    <p class="lead">El mundo visual de la marca está hecho de acuarela y trazos a mano: imperfecto, cálido y lleno de pequeños objetos que cuentan lo que hacemos.</p>
+    <div class="grid g3" style="margin-top:20px">
+      <figure class="foto"><img src="assets/img/banner-acuarela.jpg" alt="Banner de acuarela con planetas, notas musicales, corazones y flores" style="object-position:center"><figcaption>Manchas de acuarela en el degradado de la marca, con elementos sueltos alrededor.</figcaption></figure>
+      <figure class="foto"><img src="assets/img/ilustracion-abc-otono.png" alt="Portada ilustrada de El abc del otoño" style="object-fit:contain;background:#fff"><figcaption>Ilustración a mano para recursos descargables.</figcaption></figure>
+      <figure class="foto"><img src="assets/img/ilustracion-dar-gracias.png" alt="Ilustración del cuento Dar gracias" style="object-fit:contain;background:#fff"><figcaption>Cuentos con dibujos sencillos y letra manuscrita.</figcaption></figure>
+    </div>
+    <h3>Repertorio de elementos</h3>
+    <p>🪐 planetas y globo terráqueo · 🎵 notas musicales · 📚 libros apilados · 🎨 paleta y pincel · 🌿 ramitas y hojas · ⭐ estrellas · 🍄 hongos · 🦋 mariposas · ❤️ corazones · 🍂 elementos de la temporada (calabazas, hojas de otoño…).</p>
+    <p>Recursos de apoyo: puntos y confeti, flechas a mano para indicar “desliza” en carruseles e íconos planos sencillos (cerebro, caballete, manos).</p>
+  </div>
+</section>
+
+<section id="fotografia">
+  <div class="wrap">
+    <p class="eyebrow"><span class="num">07</span>Fotografía</p>
+    <h2>Estilo fotográfico</h2>
+    <div class="grid g3" style="margin-top:20px">
+      <figure class="foto"><img src="assets/img/foto-libro-fresas.jpg" alt="Libro infantil sobre fondo rosa rodeado de fresas y moras"><figcaption><b>Libros en escena.</b> Vista desde arriba, sobre un fondo de color, con objetos que cuentan la historia (fruta, confeti, hojas).</figcaption></figure>
+      <figure class="foto"><img src="assets/img/eli.jpg" alt="Retrato de Eli en exterior con plantas"><figcaption><b>Eli, natural.</b> Luz de día, plantas, flores secas y sonrisa real. Nada de estudio frío.</figcaption></figure>
+      <figure class="foto"><img src="assets/img/foto-materiales.png" alt="Plastilina casera naranja junto a una calabaza y hojas secas"><figcaption><b>Materiales naturales.</b> Plastilina casera, lana, madera, piedras y hojas: texturas que se pueden tocar.</figcaption></figure>
+    </div>
+    <div class="grid g2" style="margin-top:20px">
+      <div class="si"><h4>Buscamos</h4><ul><li>Luz natural y colores vivos pero no saturados.</li><li>Manos de niños haciendo cosas.</li><li>Fondos de la paleta (rosa, lila, azul rey, miel).</li></ul></div>
+      <div class="no"><h4>Evitamos</h4><ul><li>Fotos de banco genéricas.</li><li>Pantallas y plástico como protagonistas.</li><li>Filtros fríos o grises.</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="aplicaciones">
+  <div class="wrap">
+    <p class="eyebrow"><span class="num">08</span>Aplicaciones</p>
+    <h2>Publicaciones en redes</h2>
+    <p class="lead">La fórmula de la marca para posts de frase es un fondo plano de la paleta, la frase en script blanca, un ícono sencillo, la firma abajo y una flecha si es carrusel.</p>
+    <h3>Así se ven hoy</h3>
+    <div class="grid g4">
+      <figure class="foto"><img src="assets/img/post-lila.jpg" alt="Publicación con fondo lila"></figure>
+      <figure class="foto"><img src="assets/img/post-calabaza.jpg" alt="Publicación con fondo naranja"></figure>
+      <figure class="foto"><img src="assets/img/post-miel.jpg" alt="Publicación con fondo miel"></figure>
+      <figure class="foto"><img src="assets/img/post-frase.jpg" alt="Publicación de frase con fondo blanco y formas en menta y rosa"></figure>
+    </div>
+    <h3>Plantilla de referencia</h3>
+    <div class="grid g4">
+      <div class="post" style="background:var(--lila)">Leer juntos también es educar.<span class="firma-mini"></span><span class="flecha">→</span></div>
+      <div class="post" style="background:var(--azul-rey)">El juego es el trabajo de la infancia.<span class="firma-mini"></span></div>
+      <div class="post oscuro-texto" style="background:var(--menta)">Afuera también se aprende.<span class="firma-mini"></span><span class="flecha">→</span></div>
+      <div class="post" style="background:var(--calabaza)">Cada niño tiene su propio ritmo.<span class="firma-mini"></span></div>
+    </div>
+    <p class="pie">Frases de ejemplo, solo para mostrar la composición.</p>
+  </div>
+</section>
+
+<section id="pitayita" class="pitayita">
+  <div class="wrap">
+    <p class="eyebrow"><span class="num">09</span>Submarca</p>
+    <h2>Pitayita</h2>
+    <div class="grid g2" style="align-items:center">
+      <div>
+        <p class="lead"><strong>Pitayita</strong> es la tienda de juguetes naturales de la familia <em>Mi corazón en casa</em>, con productos inspirados en la pedagogía Waldorf.</p>
+        <p><em>“Juguetes naturales · Complementos de la imaginación · Promovemos el juego.”</em></p>
+        <h3>Relación con la marca madre</h3>
+        <ul>
+          <li>Mi corazón en casa <b>inspira y enseña</b>. Pitayita <b>ofrece los materiales</b> para jugar.</li>
+          <li>Comparten valores (juego libre, naturaleza, imaginación) y tono de voz.</li>
+          <li>En comunicación de Pitayita se agrega “de la familia Mi corazón en casa” o se menciona a @micorazonencasa.</li>
+        </ul>
+      </div>
+      <div class="card" style="text-align:center">
+        <p class="pita-logo">pita<span>yita</span></p>
+        <p class="pie">Logo de muestra solo con tipografía, mientras llega el logo real.</p>
+        <div class="grid g3" style="gap:10px;margin-top:14px" data-grupo="pitayita"></div>
+      </div>
+    </div>
+    <div class="nota"><b>Propuesta a validar:</b> la paleta de Pitayita sale de la fruta, magenta de pitaya y verde de cáscara, sobre la base de papel y madera. Necesitamos su logo actual para ajustarla (en carteles de eventos aparece uno con un personaje en rosa).</div>
+  </div>
+</section>
+
+<section id="canales">
+  <div class="wrap">
+    <p class="eyebrow"><span class="num">10</span>Canales</p>
+    <h2>Dónde encontrarnos</h2>
+    <div class="grid g3" style="margin-top:20px">
+      <a class="card canal" href="https://www.instagram.com/micorazonencasa/" target="_blank" rel="noopener"><span class="ico" style="background:var(--degradado)">IG</span><span><b>Instagram</b><small>@micorazonencasa</small></span></a>
+      <a class="card canal" href="https://www.facebook.com/micorazonencasa/" target="_blank" rel="noopener"><span class="ico" style="background:var(--azul-rey)">f</span><span><b>Facebook</b><small>Mi corazón en casa</small></span></a>
+      <a class="card canal" href="mailto:micorazonencasa@gmail.com"><span class="ico" style="background:var(--calabaza)">@</span><span><b>Correo</b><small>micorazonencasa@gmail.com</small></span></a>
+      <a class="card canal" href="https://www.instagram.com/pitayitaa/" target="_blank" rel="noopener"><span class="ico" style="background:#D6297A">IG</span><span><b>Pitayita</b><small>@pitayitaa</small></span></a>
+      <a class="card canal" href="https://pitayita.com.mx/" target="_blank" rel="noopener"><span class="ico" style="background:#5E9E3F">www</span><span><b>Tienda Pitayita</b><small>pitayita.com.mx</small></span></a>
+    </div>
+  </div>
+</section>
+
+<section id="pendientes">
+  <div class="wrap">
+    <p class="eyebrow"><span class="num">11</span>Siguientes pasos</p>
+    <h2>Pendientes</h2>
+    <ol class="pendientes">
+      <li><b>Logos originales:</b> corazón y firma en SVG o PNG transparente en alta resolución.</li>
+      <li><b>Logo de Pitayita</b> y sus colores actuales.</li>
+      <li><b>Nombre de las fuentes</b> que se usan hoy en la firma y en las plantillas.</li>
+      <li><b>Validar con Eli</b> el propósito, el lema y el tono de voz (todo lo marcado como <span class="tag">propuesta</span>).</li>
+      <li><b>Fotos recientes</b> de Eli y de productos en buena resolución, para la página web.</li>
+    </ol>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="script">Mi corazón en casa</div>
+  <p>Manual de identidad · versión 0.1 · documento de trabajo</p>
+</footer>
+
+<div class="copiado" id="copiado" role="status" aria-live="polite"></div>
+
+<script>
+const colores = {
+  principal: [
+    ["Rosa chicle","#FB74D8","#3A2A3F"],["Fucsia","#F05AA6","#fff"],["Coral","#F6655F","#fff"],["Naranja","#F7892F","#3A2A3F"]
+  ],
+  fondos: [
+    ["Lila","#B496EE","#fff"],["Malva","#C99CC7","#fff"],["Miel","#FEC96D","#3A2A3F"],["Calabaza","#EB8439","#fff"],
+    ["Fresa","#F09695","#3A2A3F"],["Menta","#CCF2E5","#3A2A3F"],["Algodón","#FFD2EF","#3A2A3F"],["Azul rey","#1F2E9A","#fff"],["Uva","#4F1696","#fff"]
+  ],
+  neutros: [
+    ["Papel","#FFF8F0","#3A2A3F"],["Blanco","#FFFFFF","#3A2A3F"],["Tinta","#3A2A3F","#fff"],["Hoja","#8DB07A","#3A2A3F"]
+  ],
+  pitayita: [
+    ["Pitaya","#D6297A","#fff"],["Cáscara","#5E9E3F","#fff"],["Madera","#E9D3B4","#3A2A3F"]
+  ]
+};
+function lum(h){return [1,3,5].map(i=>parseInt(h.substr(i,2),16)/255).map(v=>v<=.03928?v/12.92:((v+.055)/1.055)**2.4).reduce((a,v,i)=>a+v*[.2126,.7152,.0722][i],0)}
+function cr(a,b){const x=lum(a),y=lum(b);return ((Math.max(x,y)+.05)/(Math.min(x,y)+.05)).toFixed(1)}
+function rgb(h){const n=parseInt(h.slice(1),16);return [(n>>16)&255,(n>>8)&255,n&255].join(", ")}
+document.querySelectorAll("[data-grupo]").forEach(el=>{
+  const mini = el.dataset.grupo==="pitayita";
+  colores[el.dataset.grupo].forEach(([nombre,hex,texto])=>{
+    const d=document.createElement("button");
+    d.className="muestra"; d.type="button"; d.title="Copiar "+hex;
+    d.style.font="inherit"; d.style.textAlign="left"; d.style.padding="0";
+    d.innerHTML = `<div class="c" style="background:${hex};color:${texto};${mini?'height:60px':''}">Aa</div>
+      <div class="d"><b>${nombre}</b><code>${hex}</code>${mini?"":`<br><code>RGB ${rgb(hex)}</code><br><code>Blanco ${cr(hex,"#FFFFFF")} · Tinta ${cr(hex,"#3A2A3F")}</code>`}</div>`;
+    if(mini) d.querySelector(".c").textContent="";
+    d.addEventListener("click",()=>{
+      navigator.clipboard?.writeText(hex);
+      const t=document.getElementById("copiado"); t.textContent=hex+" copiado"; t.classList.add("ver");
+      clearTimeout(t._t); t._t=setTimeout(()=>t.classList.remove("ver"),1400);
+    });
+    el.appendChild(d);
+  });
+});
+</script>
+</body>
+</html>
